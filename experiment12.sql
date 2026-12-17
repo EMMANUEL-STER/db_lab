@@ -91,3 +91,5 @@ DELIMITER ;
 
 
 CALL e12_prices(50.00);
+
+-- This is an additional comment for Experiment 12.
